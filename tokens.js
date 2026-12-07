@@ -2,8 +2,8 @@
 import 'dotenv/config';
 export default [
     {
-        channelId: "1210299716936409150",
-        serverId: "1011820688228765828",
+        channelId: "1569245104009650203",
+        serverId: "1569245102352764958",
         token: process.env.TOKEN1,
         selfDeaf: false,
         autoReconnect: {
